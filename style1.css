@@ -1,0 +1,92 @@
+/* === BACKGROUND FULLSCREEN === */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background-image: url('toko-plastik-di-batam.jpg'); /* ganti dengan path gambar Anda */
+    background-size: cover;
+    background-position: center;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* === CARD LOGIN === */
+.login-container {
+    background: rgba(255, 255, 255, 0.92);
+    padding: 30px 40px;
+    border-radius: 12px;
+    box-shadow: 0 0 25px rgba(0,0,0,0.2);
+    max-width: 400px;
+    width: 100%;
+    text-align: center;
+    animation: fadeIn 0.5s ease;
+}
+
+/* === HEADING UTAMA === */
+.login-container h2 {
+    margin-bottom: 10px;
+    color: #333;
+}
+
+.login-container::before {
+    content: "Selamat Datang Di Toko Berkah Batam";
+    display: block;
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 12px;
+    color: #1363DF;
+}
+
+/* === FORM ELEMENTS === */
+.login-container label {
+    display: block;
+    margin: 12px 0 5px;
+    text-align: left;
+    font-weight: 600;
+    color: #444;
+}
+
+.login-container input[type="text"],
+.login-container input[type="password"] {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+.login-container button {
+    width: 100%;
+    margin-top: 20px;
+    padding: 12px;
+    background-color: #1363DF;
+    color: white;
+    font-weight: bold;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+.login-container button:hover {
+    background-color: #0e52be;
+}
+
+/* === PESAN ERROR === */
+.pesan {
+    background-color: #ffebee;
+    color: #c62828;
+    padding: 10px;
+    border-left: 5px solid #c62828;
+    margin-bottom: 15px;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+/* === ANIMASI FADE === */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(-10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
